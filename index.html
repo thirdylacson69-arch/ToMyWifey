@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Monthsary Date Check</title>
+
+    <style>
+        body{
+            background-color:pink;
+            text-align:center;
+            margin-top:150px;
+            font-family:Arial, sans-serif;
+        }
+
+        input{
+            padding:10px;
+            font-size:16px;
+        }
+
+        button{
+            padding:10px 20px;
+            background:black;
+            color:white;
+            border:none;
+            cursor:pointer;
+        }
+
+        button:hover{
+            background:blueviolet;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Enter Our Monthsary Date ❤️</h1>
+
+    <input type="date" id="monthsaryDate">
+    <br><br>
+
+    <button onclick="checkDate()">Submit</button>
+
+    <script>
+        function checkDate() {
+            let date = document.getElementById("monthsaryDate").value;
+
+            if(date === "2025-03-21"){
+                window.location.href = "message.html";
+            }else{
+                alert("Oops! That's not our special date ❤️");
+            }
+        }
+    </script>
+
+</body>
+</html>
